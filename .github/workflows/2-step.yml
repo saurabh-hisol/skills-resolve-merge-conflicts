@@ -1,10 +1,12 @@
 name: Step 2
 
 on:
-  pull_request_target:
+  pull_request:
     types: [synchronize]
     branches:
       - main
+
+  workflow_dispatch:
 
 permissions:
   contents: read
